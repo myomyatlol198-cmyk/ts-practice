@@ -61,7 +61,7 @@ interface byPlain{
     distance: number;
 }
 
-type Travel = byCar | byBus | byPlain;
+type Travel = byCar | byBus | byPlain ;
 
 function typeOfTravel(type: Travel): string{
     if(type.kind === "By Car"){
